@@ -23,6 +23,18 @@ docs/       MVP, architecture, database, and API docs
 extension/  Chrome extension MVP notes
 ```
 
+## Screenshots
+
+![Login](docs/screenshots/login.png)
+
+![Dashboard](docs/screenshots/dashboard.png)
+
+![Upload CV](docs/screenshots/upload-cv.png)
+
+![Settings](docs/screenshots/settings.png)
+
+![Admin](docs/screenshots/admin.png)
+
 ## Local Development
 
 Backend:
