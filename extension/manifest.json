@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "CareerFlow AI",
+  "description": "Capture job pages, preview match signals, and assist application forms.",
+  "version": "0.1.0",
+  "permissions": ["activeTab", "storage", "scripting"],
+  "host_permissions": ["http://localhost:8000/*"],
+  "action": {
+    "default_title": "CareerFlow AI",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

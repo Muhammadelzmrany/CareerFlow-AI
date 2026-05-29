@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CareerFlow AI</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="header">
+        <div>
+          <p class="eyebrow">CareerFlow AI</p>
+          <h1>Job assistant</h1>
+        </div>
+        <span id="statusBadge" class="badge">Idle</span>
+      </header>
+
+      <section class="panel">
+        <label>
+          API URL
+          <input id="apiBaseUrl" type="url" placeholder="http://localhost:8000" />
+        </label>
+        <label>
+          User ID
+          <input id="userId" type="text" placeholder="demo-user" />
+        </label>
+        <button id="saveSettings" type="button">Save settings</button>
+      </section>
+
+      <section class="panel">
+        <div class="actions">
+          <button id="captureJob" type="button">Capture page</button>
+          <button id="sendJob" type="button" disabled>Send to backend</button>
+        </div>
+        <div id="jobPreview" class="preview muted">No job captured yet.</div>
+      </section>
+
+      <section class="panel">
+        <div class="actions">
+          <button id="getMatch" type="button" disabled>Get match</button>
+          <button id="fillForm" type="button">Fill form</button>
+        </div>
+        <div id="matchPreview" class="preview muted">Match signals will appear here.</div>
+      </section>
+
+      <section class="panel">
+        <h2>Form details</h2>
+        <label>
+          Full name
+          <input id="fullName" type="text" autocomplete="name" />
+        </label>
+        <label>
+          Email
+          <input id="email" type="email" autocomplete="email" />
+        </label>
+        <label>
+          Phone
+          <input id="phone" type="tel" autocomplete="tel" />
+        </label>
+        <label>
+          Location
+          <input id="location" type="text" autocomplete="address-level2" />
+        </label>
+      </section>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
